@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<head>
+    <title>Commands</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./assets/donut.webp">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="pic1" src="./assets/donut.webp"></a>
+        <div class="intro">
+            <h1 class="heading">DonutSMP</h1>
+            <p>By: DrDonutt</p>
+        </div>
+        <div class="navs">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="youtubers.html">Youtubers</a>
+            <a href="discord.html">Join Discord!</a>
+            <a class="current" href="command.html"> Commands in Server</a>
+            <a href="donation.html">Donate Money</a>
+        </div>
+    </header>
+    <main>
+        <p>There are many commands in DonutSMP:</p>
+        <p>Here are some of the most useful:</p>
+        <ul>
+            <li><p>/sell: Sell stuff fast but low profit.</p></li>
+            <li><p>/ah: Auction where you buy stuff and post stuff<br>by holding an item and /ah sell [price]</p></li>
+            <li><p>/orders: Complete people's orders to get more money.</p></li>
+            <li><p>/pay [player] [amount]: Pay a player money.</p></li>
+            <li><p>/sethome: Set your home location.</p></li>
+            <li><p>/rtp [region]: TP to a random place.</p></li>
+            <li><p>/tpa [player]: TP to a player.</p></li>
+        </ul>
+        <p>Best sound you ever hear in DonutSMP:</p>
+        <button onclick="playOrb()">Play Sound</button>
+    </main>
+    <footer>
+        <p>© 2025 hardmechanics + DrDonutt All rights reserved.</p>
+    </footer>
+    <script>
+        function playOrb() {
+            const orb = new Audio('orb.mp3');
+            orb.currentTime = 0;
+            orb.play();
+        }
+    </script>
+</body>
